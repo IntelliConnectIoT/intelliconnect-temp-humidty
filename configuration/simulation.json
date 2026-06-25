@@ -1,0 +1,14 @@
+{
+  "warning_threshold_c": 32.0,
+  "danger_threshold_c": 42.0,
+
+  "rising_duration_range": [30, 90],
+  "warning_duration_range": [20, 60],
+  "danger_hold_range": [10, 30],
+
+  "outage_duration_range": [50, 70],
+
+  "episode_interval_range": [300, 1200],
+
+  "noise_stddev": 0.15
+}

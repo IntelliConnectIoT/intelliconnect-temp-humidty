@@ -1,0 +1,16 @@
+{
+    "host": "intelliconnect.cognitech.systems",
+    "port": 8883,
+    "security": true,
+    "device": "",
+    "device_id": "",
+    "name": "",
+    "username": "",
+    "password": "",
+    "platform": "",
+    "project": "",
+    "site": "",
+    "zone": "",
+    "sensors": [],
+    "actuators": []
+}
